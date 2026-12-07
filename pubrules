@@ -48,8 +48,8 @@ provider() {
   fetch "$1" "$2" providers deploy.providers
   with+=(--with "$fetched")
 }
-provider https://github.com/Sustenaut/pubdeploy/releases/download/v0.5.2/pubdeploy-0.5.2-py3-none-any.whl d783284288181f025e11d64505c1a28cf52ba24231d5309e03d1073914cfa457
-provider https://github.com/Sustenaut/pubsec/releases/download/v0.3.0/pubsec-0.3.0-py3-none-any.whl a9036c741e29098cdd04baf64c7873e0ff1dd6e7bde12e9671a3940370724e18
+provider https://github.com/Sustenaut/pubdeploy/releases/download/v0.14.1/pubdeploy-0.14.1-py3-none-any.whl c9383a88f8908d9b7e14a583353a09d574c7ea731b46033fa3f8fcdddc79ee95
+provider https://github.com/Sustenaut/pubsec/releases/download/v0.6.1/pubsec-0.6.1-py3-none-any.whl e4864da64905775bc426483c6a8c723df0a315a8c3283ab4f2e6190fa6b93c96
 
 # pubrules' own wheel, by the sha256 tests/requirements.lock pins, from the mirror when GitHub fails.
 from="https://github.com/Sustenaut/pubrules/releases/download/v0.45.0/pubrules-0.45.0-py3-none-any.whl"
