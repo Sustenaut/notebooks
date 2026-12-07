@@ -24,7 +24,7 @@ permissions:
 
 jobs:
   deploy:
-    uses: Sustenaut/pubdeploy/.github/workflows/k8s-deploy.yml@fc34f05c790732a1ea831d896e557e9f816cba50 # v0.5.0
+    uses: Sustenaut/pubdeploy/.github/workflows/k8s-deploy.yml@42cafd93326a51ea415f721dadd73e4208dacb80 # v0.14.1
     with:
       image: ghcr.io/sustenaut/notebooks
       deploys: |
