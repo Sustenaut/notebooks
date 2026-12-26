@@ -36,7 +36,7 @@ function render({ model, el }: { model: Model; el: HTMLElement }) {
   el.append(style);
   registerProperties();
   const mount = document.createElement("div");
-  mount.className = "font-sans text-ink";
+  mount.className = "schema-form font-sans text-ink";
   el.append(mount);
   const root = createRoot(mount);
   const draw = () =>
