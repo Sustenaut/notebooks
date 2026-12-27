@@ -10,7 +10,7 @@
     "test": "npm run typecheck && npm run unit"
   },
   "dependencies": {
-    "@sustenaut/ui": "github:Sustenaut/ui#3d5b48c6e75d3e42fe899d9ce3ad2e962ffa0211",
+    "@sustenaut/ui": "github:Sustenaut/ui#v0.1.9",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-hook-form": "7.91.0"

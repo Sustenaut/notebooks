@@ -69,8 +69,7 @@ notebook, wrap it with `mo.ui.anywidget(...)` and read `.value["value"]`. Check 
 `form.errors(values)`, which applies the same schema with jsonschema (draft 7, as JSON Forms' ajv does) and
 names each problem by its JSON Pointer.
 
-`@sustenaut/ui` is pinned in `package.json` to the commit that merged its JSON Forms support
-(Sustenaut/ui#4), as there is no release with it yet. Move the pin to a tag once one is cut.
+`@sustenaut/ui` is pinned in `package.json` to a release tag.
 
 ## The site
 

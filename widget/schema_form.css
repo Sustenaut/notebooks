@@ -5,3 +5,12 @@
 @import "tailwindcss/utilities.css" layer(utilities);
 @import "@sustenaut/ui/theme.css";
 @source "./";
+
+/* Without preflight, boxes are content-box, and the library's one control height (h-control) would come on top
+   of a control's padding and border. Inside the widget only. */
+@layer base {
+  .schema-form,
+  .schema-form * {
+    box-sizing: border-box;
+  }
+}
